@@ -3,7 +3,7 @@
 - **Mã đề:** 03
 - **Họ tên:** Nguyễn Duy Đạt
 - **Lớp:** HCM_KS25_CNTT7
-- **Link repository:**
+- **Link repository:** https://github.com/datllkk456-spec/HCM-K25-CNTT7-CTDL-GT_H01.git
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Phiên bản Python (gõ `python --version`):** Python 3.14.3
 
